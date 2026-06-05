@@ -1,0 +1,28 @@
+.dashboard{
+  height:100vh;
+  background:#f5f7fb;
+}
+
+.main-layout{
+  display:flex;
+  height:calc(100vh - 70px);
+}
+
+.editor-section{
+  flex:1;
+  padding:20px;
+}
+
+.document-header{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:15px;
+}
+
+.document-title{
+  width:400px;
+  font-size:24px;
+  border:none;
+  outline:none;
+  font-weight:bold;
+}
